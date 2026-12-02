@@ -15,6 +15,8 @@
     @vite(['resources/css/app.css', 'resources/js/app.js'])
 </head>
 
+<footer class="text-gray-700 mb-4">Javier Martínez Vilaplana</footer>
+
 <body class="bg-gray-100">
     <div class="w-3/4 mx-auto">
         <x-success-message class="my-4" />
