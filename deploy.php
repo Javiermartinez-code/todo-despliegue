@@ -7,7 +7,7 @@ require 'recipe/laravel.php';
 
 set('application', 'todo-despliegue-jmartinez');
 set('repository', 'https://github.com/Javiermartinez-code/todo-despliegue.git');
-set('branch', 'main');
+set('branch', 'main'); 
 set('git_tty', true); // hacer git clone con una terminal interactiva para poder ver la salida en directo.
 
 add('shared_files', []);
